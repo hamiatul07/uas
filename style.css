@@ -1,0 +1,298 @@
+/* Halaman Sambutan Awal */
+#welcome-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+                url('https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3638824192048234386') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 1.5s ease-out;
+}
+
+.welcome-content {
+    text-align: center;
+    color: white;
+    animation: slideUp 1.2s ease-out;
+}
+
+.welcome-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+    animation: fadeInDown 1.5s ease-out;
+}
+
+.welcome-content p {
+    font-size: 1.8em;
+    margin-bottom: 40px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+#start-order {
+    background: linear-gradient(to right, #ff6b6b, #ee5a24);
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.5em;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease;
+    animation: pulseGlow 2s infinite;
+}
+
+#start-order:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Animasi Tambahan untuk Welcome */
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(100px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseGlow {
+    0% { box-shadow: 0 8px 20px rgba(255, 107, 107, 0.4); }
+    50% { box-shadow: 0 8px 30px rgba(255, 107, 107, 0.8); }
+    100% { box-shadow: 0 8px 20px rgba(255, 107, 107, 0.4); }
+}
+
+/* Fade out saat tombol diklik */
+.fade-out {
+    animation: fadeOut 1s ease-out forwards;
+}
+
+@keyframes fadeOut {
+    to { opacity: 0; visibility: hidden; }
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f8ff, #e0f7fa);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    animation: bgGradient 15s ease infinite;
+}
+
+@keyframes bgGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    animation: fadeInDown 1s ease-out;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    animation: fadeInUp 1s ease-out;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    background: #f9f9f9;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeInUpItem 0.8s ease-out forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+.item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.item:hover img {
+    transform: scale(1.1);
+}
+
+.item h3 {
+    margin: 12px 0 8px;
+}
+
+.item p {
+    font-weight: bold;
+    color: #e74c3c;
+    font-size: 1.1em;
+}
+
+.quantity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.quantity button {
+    background: #3498db;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.quantity button:hover {
+    background: #2980b9;
+    transform: scale(1.2);
+    animation: none;
+}
+
+.quantity span {
+    font-size: 1.3em;
+    font-weight: bold;
+    min-width: 30px;
+    transition: all 0.3s ease;
+}
+
+.quantity span.bounce {
+    animation: bounce 0.5s ease;
+}
+
+#cart {
+    background: #ecf0f1;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    opacity: 0;
+    animation: fadeIn 1s ease-out 0.5s forwards;
+}
+
+#cart-items li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #bbb;
+    animation: fadeInLeft 0.5s ease-out;
+}
+
+#total {
+    font-size: 1.4em;
+    font-weight: bold;
+    text-align: right;
+    color: #27ae60;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: border 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+#submit-order {
+    background: linear-gradient(to right, #27ae60, #2ecc71);
+    padding: 15px 20px;
+    font-size: 1.2em;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#submit-order:hover {
+    transform: scale(1.05);
+}
+
+#order-summary {
+    display: none;
+    background: linear-gradient(to bottom, #d5f5e3, #c8e6c9);
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 2px solid #a9dfbf;
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUpItem {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(52, 152, 219, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(52, 152, 219, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(52, 152, 219, 0); }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-15px); }
+    60% { transform: translateY(-10px); }
+}
+
+@media (max-width: 600px) {
+    .quantity button { width: 35px; height: 35px; }
+}
+

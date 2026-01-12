@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kantin Hamiatul Fitri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Halaman Sambutan Awal -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1>Selamat Datang di Kantin Hamiatul Fitri</h1>
+            <p>Silahkan pesan menu yang Anda inginkan</p>
+            <button id="start-order">Mulai Pesan</button>
+        </div>
+    </div>
+
+    <!-- Halaman Utama Pemesanan (sebelumnya tersembunyi) -->
+    <div id="main-content" style="display: none;">
+        <div class="container">
+            <h1>Kantin Hamiatul Fitri</h1>
+            <p style="text-align:center; margin-bottom: 30px;">Pilih menu favoritmu dan pesan sekarang!</p>
+
+            <h2>Daftar Menu</h2>
+            <div class="menu" id="menu"></div>
+
+            <h2>Keranjang Pesanan</h2>
+            <div id="cart">
+                <ul id="cart-items"></ul>
+                <p id="total">Total: Rp 0</p>
+            </div>
+
+            <form id="order-form">
+                <label>Nama Siswa:</label>
+                <input type="text" id="nama" required>
+                
+                <label>Kelas:</label>
+                <input type="text" id="kelas" required placeholder="Contoh: X IPA 1">
+                
+                <button type="submit" id="submit-order">Pesan Sekarang</button>
+            </form>
+
+            <div id="order-summary"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
